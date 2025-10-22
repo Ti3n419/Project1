@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Bomb
+  - Bald Pirate
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Objects on ground
+  - Player
+  - Bomb
+  - RangeDame
+  - Enemy
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Object on canvas
+  m_SortingLayers:
+  - name: Background
+    uniqueID: 3414424123
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 2270682541
+    locked: 0
+  - name: Bomb
+    uniqueID: 3064394821
+    locked: 0
+  - name: Terrain
+    uniqueID: 2411949509
+    locked: 0
+  - name: Object UI
+    uniqueID: 3510616229
+    locked: 0
